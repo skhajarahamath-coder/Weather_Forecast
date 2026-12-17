@@ -11,8 +11,11 @@ __pycache__/
 .env
 .env.*
 
-# Raw datasets (50+ CSV files)
-data/raw/
+# Ignore all raw CSV files
+data/raw/*.csv
+
+# Keep the master dataset required for forecasting
+!data/raw/master_weather.csv
 
 # Frontend dependencies
 node_modules/

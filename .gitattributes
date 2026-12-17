@@ -1,0 +1,3 @@
+models/temperature_model.pkl filter=lfs diff=lfs merge=lfs -text
+models/humidity_model.pkl filter=lfs diff=lfs merge=lfs -text
+models/rainfall_model.pkl filter=lfs diff=lfs merge=lfs -text

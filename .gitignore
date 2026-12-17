@@ -1,0 +1,32 @@
+# Python virtual environment
+venv/
+env/
+**/venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+.env.*
+
+# Raw datasets (50+ CSV files)
+data/raw/
+
+# Frontend dependencies
+node_modules/
+**/node_modules/
+
+# Frontend build files
+frontend/dist/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

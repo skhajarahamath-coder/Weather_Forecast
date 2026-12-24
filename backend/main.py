@@ -1,7 +1,6 @@
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
-from forecast import generate_forecast as generate_ml_forecast, normalize_name
-
+from backend.forecast import generate_forecast as generate_ml_forecast, normalize_name
 import os
 import joblib
 import requests
